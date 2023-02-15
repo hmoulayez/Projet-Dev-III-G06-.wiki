@@ -1,3 +1,5 @@
+
+***
 # Bienvenue sur le wiki du Projet-Dev-III-G06!
 ## I. Descritpion du client et du projet
 ### 1. La cliente
@@ -16,4 +18,3 @@ La cliente souhaite également pouvoir exposer les photos d'événements durant 
 Les visiteurs doivent aussi pouvoir introduire une demande de devis au travers d'un formulaire.
 La cliente souhaite aussi un blog sur le site qui traitera de sujet ayant trait à la mode.
 Une page proposera des croquis dont les robes n'ont pas encore été réalisées. Le visiteur interessé pourra demander la robe réalisée du croquis.
-
