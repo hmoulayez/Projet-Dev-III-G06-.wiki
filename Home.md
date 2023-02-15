@@ -1,7 +1,7 @@
 
 ***
 # Bienvenue sur le wiki du Projet-Dev-III-G06!
-## I. Descritpion du client et du projet
+## I. Descritpion du projet
 ### 1. La cliente
 Notre cliente est une étudiante/entrepreneure ayant créer sa marque il y a moins d'un an. C'est une marque dédiée à la création de robes d'événements destinées à des femmes passionnées de couture et de robes sur mesure.
 La cliente a déjà un site conçu à l'aide de Wix. Cependant, elle souhaite refaire ce site afin d'améliorer l'expérience utilisateur et diminuer le temps de chargement du site qui verra surement son nombre de photos augmenter.
