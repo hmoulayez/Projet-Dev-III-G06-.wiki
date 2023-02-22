@@ -18,3 +18,11 @@ La cliente souhaite également pouvoir exposer les photos d'événements durant 
 Les visiteurs doivent aussi pouvoir introduire une demande de devis au travers d'un formulaire.
 La cliente souhaite aussi un blog sur le site qui traitera de sujet ayant trait à la mode.
 Une page proposera des croquis dont les robes n'ont pas encore été réalisées. Le visiteur interessé pourra demander la robe réalisée du croquis.
+
+## II. Apprentissage personnel.
+
+### Utilisation de clockify
+Apprendre les B-A-BA de clockify (tutoriel d'environ 10 minutes): https://youtu.be/09o7BHvcnSc
+ 
+### 1. Utilisation de Figma
+Apprendre les B-A-BA de Figma (tutoriel de 15 minutes environ) : https://youtu.be/vaMICSS-x7w
