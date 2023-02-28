@@ -6,7 +6,7 @@
     * [Description du Projet](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-projet)
     * [Concept UI](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#conception-de-lui)
     * [Backlog](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Backlog)
-3. [Analyse technique: Architecture et Backend](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Architecture-et-Backend#architecture)
+3. [Analyse technique: Architecture et Backend](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Architecture-et-Backend)
     * [Architecture](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Architecture-et-Backend#architecture)
     * [Backend](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Architecture-et-Backend#backend)
     * [Base de données](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Architecture-et-Backend#base-de-donn%C3%A9es)
