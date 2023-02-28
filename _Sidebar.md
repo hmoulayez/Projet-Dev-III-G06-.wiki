@@ -1,6 +1,6 @@
 ## Table des matières
 1. [Sujet et Groupe](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki#dev-web---groupe-xx---projet-nom_projet)
-2. [Analyse des besoins et Backlog](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-client)
+2. [Analyse des besoins et Backlog](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog)
     * [Description du client](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-client)
     * [Contact avec le client](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#contacts-avec-le-client)
     * [Description du Projet](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-projet)
