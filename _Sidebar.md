@@ -1,4 +1,4 @@
-## Table des matières (à faire avant jeudi)
+## Table des matières
 1. [Sujet et Groupe](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki#dev-web---groupe-xx---projet-nom_projet)
 2. [Analyse des besoins et Backlog](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-client)
     * [Description du client](https://github.com/hmoulayez/Projet-Dev-III-G06-/wiki/Analyse-des-besoins-et-Backlog#description-du-client)
