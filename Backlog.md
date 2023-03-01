@@ -1,12 +1,10 @@
 # Liste des utilisateurs
 
-[La descriptions des différents types d'utilisateurs de l'application, par exemple : ]
+* Administrateur : il est chargé de mettre les nouvelles collections en lignes. C'est également lui qui reçoit les demandes de devis et qui renvoie le devis aux clients. 
 
-* Administrateur : [Explication du métier]
+* Client connecté : il s'agit d'un client qui a créé un compte utilisateur et qui navigue sur le site en se connectant sur son compte. Il souhaite rajouter les modèles qui l'intéresse sur son panier pour pouvoir en demander le devis plus tard
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client non connecté: il s'agit du client qui n'a pas encore de compte utilisateur. Il souhaite voir les modèles et services de la marque mais ne veut pas nécessairement commander un article. Il s'intéresse peut être juste aux événements auxquels participent la marque ainsi que le blog.
 
 # User Stories
 
@@ -14,10 +12,10 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template))
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]
-4. ...
+1. [US Page d'accueil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/4)
+2. 
+3. 
+4. 
 
 [Pour rappel :
 
