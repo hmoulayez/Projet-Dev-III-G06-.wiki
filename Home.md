@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 -- | -- | -- | --
-Chennaoui Marwa | maerwa522 | [Lien US] | [Lien US]
+Chennaoui Marwa | marwa522 | [Lien US] | [Lien US]
 Cybers Thomas | ThomasCybers | [Lien US] | [Lien US]
 Moulaye Zeini Habibou | hmoulayez | [US Page d'accueil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/4) | [Lien US]
 Verkyndt Jerome | Jerome Verkyndt | [Lien US] | [Lien US]
