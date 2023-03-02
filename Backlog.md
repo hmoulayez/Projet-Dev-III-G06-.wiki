@@ -12,10 +12,18 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [US Page d'accueil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/4)
-2. 
-3. 
-4. 
+1. [Page d'accueil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/4)
+2. [Consultation de collections](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/5)
+3. [Gestion de catalogue](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/13)
+4. [Consultation de services proposés](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/7)
+5. 
+6. 
+7.  
+8. 
+9. 
+10. 
+11. 
+12. 
 
 [Pour rappel :
 
