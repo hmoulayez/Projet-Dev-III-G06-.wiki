@@ -16,11 +16,11 @@
 2. [Consultation de collections](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/5)
 3. [Gestion de catalogue](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/13)
 4. [Consultation de services proposés](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/7)
-5. 
-6. 
-7.  
-8. 
-9. 
+5. [Page de contact](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/9)
+6. [Demander un devis](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/11)
+7. [Description de la marque et de la créatrice](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/8)
+8. [Passer une commande](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/15)
+9. [Consultation de l'état d'une commande](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/2)
 10. 
 11. 
 12. 
