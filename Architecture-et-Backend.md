@@ -1,4 +1,4 @@
-# Architecture
+# ## ### # # Architecture
 
 
 
@@ -17,17 +17,12 @@
 
 # Backend
 
-[Technologie choisie]
+Node.JS
 
 1. Justification du choix
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres. Le choix effectué ne doit pas être trivial.
-
-Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
-
-* "parce que nous avons fait du Python en Q1 "
-* "parce que nous avions envie d'apprendre cette technologique "
-* "parce que c'est une technologie très utilisée sur Internet ]
+Pour le backend nous avons choisi Node JS pour plusieurs raisons.
+Premièrement car Node JS permet de travailler un language de programmation connu de tous à savoir Javascript qui est normalement utilisé pour la création d'application au niveau frontend. Nous aurions pu prendre Fast API qui lui utiliissait Python comme language mais Node JS est plus avantageux car plus rapide que Fast API dû au fait du moteur V8 de google sur lequel il est construit. Node JS possède une communauté plus importante car utilisée depuis plus longtemps ce qui donne accès à un plus grand nombre de modules et de packages.
 
 2. Organisation du code
 
