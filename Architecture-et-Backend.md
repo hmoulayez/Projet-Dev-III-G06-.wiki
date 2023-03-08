@@ -38,9 +38,12 @@ Premièrement car Node JS permet de travailler un language de programmation conn
 
 # Base de données
 
-[Technologie choisie]
+MySQL
 
 1. Justification du choix
+
+Pour la basse de donné nous avons choisi MySQL pour avoir une base de donné relationnel car dans nos donnés on a besoin de faire des relations pour le bon fonctionnement du site ( par exemple la relation entre chaque commande et le client qui passe commande).
+De plus MySQL est facile d’utilisation et pour un petit site web de vente de robe il est bien adapté pour la taille de la base à donner du site. MySQL est aussi open source et donc gratuit donc pour la taille de l’entreprise et le budget du client. MySQL offre aussi une sécurité des donnés ce qui est important car des donnés sur les clients seront stockés comme l’adresse, le numéro et les mensurations. Et MySQL est très flexible car compatible avec plusieurs languages de programmation tel que java, python, PHP et etc. Ce qui fait que MySQL est un excellent choit pour cette situation.
 
 2. Diagrammes
 
