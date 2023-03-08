@@ -47,4 +47,5 @@ De plus MySQL est facile d’utilisation et pour un petit site web de vente de r
 
 2. Diagrammes
 
+![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/Architecture_de_la_DB.pdf)
 [Schémas EA / Relationnel de la DB] [Texte expliquant les diagrammes et justifiant les choix de conception]
