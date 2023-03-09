@@ -30,7 +30,9 @@ Premièrement car Node JS permet de travailler un language de programmation conn
 
 3. Diagramme de classes UML
 
+![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/UML.jpg)
 [Diagramme de classes] [Explication textuelle du diagramme de classes]
+
 
 4. Fonctionnement
 
