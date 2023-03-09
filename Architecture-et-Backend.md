@@ -19,7 +19,7 @@ Premièrement car Node JS permet de travailler un language de programmation conn
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+[Structure des fichiers et dossiers du code source du backend](https://github.com/hmoulayez/Projet-Dev-III-G06-/tree/main/backend)
 
 3. Diagramme de classes UML
 
