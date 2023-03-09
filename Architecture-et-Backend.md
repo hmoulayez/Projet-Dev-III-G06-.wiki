@@ -5,14 +5,8 @@
 
 Le serveur Web est construit avec NodeJS et Express. Il gère les requêtes HTTP provenant du navigateur de l'utilisateur et communique avec l'application serveur et la base de données. L'application Serveur est également construite avec NodeJS et Express. Elle est responsable de la logique de l'application, y compris la gestion des requêtes reçues du serveur Web et la communication avec la base de données pour stocker et récupérer les données. La base de données est construite avec My sql. Elle stocke les informations sur les robes disponibles à la vente, les commandes passées et en cours et les infos client. Les composants Vus sont utilisés pour créer l'interface utilisateur de l'application. Ils sont exécutés dans le navigateur de l'utilisateur et interagissent avec le serveur Web via des requêtes HTTP. Le Service externe de paiement est utilisé pour gérer les transactions financières de l'application. Il peut s'agir d'un service tel que PayPal. Ce service est accessible via une API et est utilisé par l'Application Serveur pour traiter les transactions financières.
 
-[ Toute information technique utile au projet.]
+Dans cette architecture, le serveur Web et l'application serveur communiquent entre eux via des protocoles de communication tels que HTTP où Web Socket. L'application serveur interagit avec la Base de données en utilisant un langage de requête tel que SQL. Les composants Vus sont utilisés pour créer une interface utilisateur interactive et sympathique pour les utilisateurs de l'application.
 
-[ Pour rappel :
-
-* Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent. Le schéma est clair et légendé.
-* Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent.
-* Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.
-]
 
 # Backend
 
