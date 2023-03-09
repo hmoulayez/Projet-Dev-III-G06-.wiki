@@ -25,7 +25,7 @@ Premièrement car Node JS permet de travailler un language de programmation conn
 
 ![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/UML.jpg)
 
-
+Le client peut voir les robes, il peut inscrire et voir ses mensurations et voir ses commandes en cours ou passé. Chaque commande ne peut être lié à un seul produit et à un seul client si les clients ou le produit sont supprimés la commande disparaissent. La commande a aussi un statut d'avancement. Le produit lui est lié à une collection et une catégorie. Le produit ne peut avoir qu'une catégorie et une collection mais une collection et une catégorie peuvent être liées à plusieurs produits. Le produit peut aussi avoir zéro ou plusieurs avis sur le produit.
 
 4. Fonctionnement
 
