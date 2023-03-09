@@ -1,6 +1,6 @@
 # Architecture
 
-
+![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/Architecture.jpg)
 
 [Schéma représentant l'architecture de l'application Web]
 
