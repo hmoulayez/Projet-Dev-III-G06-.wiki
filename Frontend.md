@@ -18,7 +18,25 @@ Vue.js peut être utilisé en combinaison avec des bibliothèques CSS populaires
 
 ## 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+* assets : Ce dossier contient des ressources statiques, telles que des images, des icônes et des fichiers de style.
+
+* components : Ce dossier contient des composants Vue réutilisables. Chaque composant est composé de trois fichiers : un fichier HTML (avec l'extension .vue), un fichier de style et un fichier JavaScript.
+
+* router : Ce dossier contient le code de routage pour l'application Vue. Il définit les routes pour chaque vue et gère la navigation de page en page.
+
+* store : Ce dossier contient le code de gestion de l'état global de l'application. Il utilise Vuex, qui est la bibliothèque de gestion d'état officielle de Vue.
+
+* views : Ce dossier contient les vues de l'application. Chaque vue correspond à une page et est composée d'un ou plusieurs composants.
+
+* App.vue : C'est le composant racine de l'application Vue. Il contient la structure de base de la page, comme l'en-tête et le pied de page.
+
+* main.js : C'est le point d'entrée de l'application Vue. Il initialise l'application et charge les dépendances nécessaires.
+
+* .env : Ce fichier contient les variables d'environnement pour l'application, telles que les clés d'API.
+
+* package.json : Ce fichier définit les dépendances de l'application et les scripts npm pour exécuter des tâches telles que le lancement de l'application ou la construction pour la production.
+
+_Ceci est une structure générique qui sera adaptée en fonction de nos besoins_
 
 ## 4. Apparence
 
