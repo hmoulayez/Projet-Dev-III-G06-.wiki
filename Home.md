@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 -- | -- | -- | --
 Chennaoui Marwa | marwa522 | [US Passage de commande](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/15) | [Lien US]
-Cybers Thomas | ThomasCybers | [US Créer un profil] (https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/12) | [Lien US]
+Cybers Thomas | ThomasCybers | [US Créer un profil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/12) | [Lien US]
 Moulaye Zeini Habibou | hmoulayez | [US Page d'accueil](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/4) | [Lien US]
 Verkyndt Jerome | Jerome Verkyndt | [US Gestion catalogue](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/13#issue-1605510178) | [Lien US]
 
