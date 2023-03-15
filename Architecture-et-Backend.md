@@ -15,7 +15,7 @@ Node.JS
 1. Justification du choix
 
 Pour le backend nous avons choisi Node JS pour plusieurs raisons.
-Premièrement car Node JS permet de travailler un language de programmation connu de tous à savoir Javascript qui est normalement utilisé pour la création d'application au niveau frontend. De plus nous utilisons vue.js pour le frontend ce qui permet de travailler avec le même langage pour le frontend et le backend ce qui rend le travaille plus facile. Nous aurions pu prendre Fast API qui lui utiliissait Python comme language mais Node JS est plus avantageux car plus rapide que Fast API dû au fait du moteur V8 de google sur lequel il est construit. Node JS possède une communauté plus importante car utilisée depuis plus longtemps ce qui donne accès à un plus grand nombre de modules et de packages.
+Premièrement car Node JS permet de travailler un language de programmation connu de tous à savoir Javascript qui est normalement utilisé pour la création d'application au niveau frontend. De plus nous utilisons vue.js pour le frontend ce qui permet de travailler avec le même langage pour le frontend et le backend ce qui rend le travaille plus facile pour l'écriture du code et permettra d'éviter les erreurs de languages. Nous aurions pu prendre Fast API qui lui utilisait Python comme language mais Node JS est plus avantageux car plus rapide que Fast API dû au fait du moteur V8 de google sur lequel il est construit. Node JS possède une communauté plus importante car utilisée depuis plus longtemps ce qui donne accès à un plus grand nombre de modules et de packages.
 
 2. Organisation du code
 
