@@ -12,6 +12,8 @@ Par après, Vue.js est réputé pour offrir de bonnes performances, la version 3
 
 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 
+Vue.js est un framework basé sur JS qui reprend les principes du HTML et du **CSS**.
+
 Vue.js peut être utilisé en combinaison avec des bibliothèques CSS populaires telles que Bootstrap, Materialize, Tailwind CSS, etc. Cela permet aux développeurs de profiter des avantages des bibliothèques CSS tout en utilisant les composants Vue.js pour créer des interfaces utilisateur interactives et réactives.
 
 3. Organisation du code
