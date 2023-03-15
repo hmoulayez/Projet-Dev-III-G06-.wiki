@@ -1,6 +1,6 @@
 # Frontend
 
-Vue.JS
+**Vue.JS**
 
 1. Justification du choix du framework JS
 
