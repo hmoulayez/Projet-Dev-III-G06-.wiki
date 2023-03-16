@@ -7,6 +7,7 @@ Si URL :
 * Florent Kiecken - SDLV, Tutoriel Figma UX/UI : comment designer une maquette de site web, 02/03/2022, https://youtu.be/vaMICSS-x7w , 28/02/2023
 * w3schools, Node.js MySQL, https://www.w3schools.com/nodejs/nodejs_mysql.asp , 07/03/2023
 * Will Alexander, Passez au Full Stack avec Node.js, Express et MongoDB, 17/02/2023, https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb , 08/03/2023
+* Fatima.Z, MariaDB vs MySQL – Principales différences, avantages et inconvénients, et plus encore, 06/01/2023, https://www.hostinger.fr/tutoriels/mariadb-vs-mysql, 15/03/2023 
 
 Si document publié :
 
