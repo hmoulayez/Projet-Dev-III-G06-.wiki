@@ -19,7 +19,19 @@ Premièrement car Node JS permet de travailler un language de programmation conn
 
 2. Organisation du code
 
-[Structure des fichiers et dossiers du code source du backend](https://github.com/hmoulayez/Projet-Dev-III-G06-/tree/main/backend)
+Le code du backend est structuré autour des dossiers et fichiers suivants : 
+
+* config : le dossier config contient les fichiers de configuration pour l'application. Ces fichiers peuvent inclure des variables d'environnement, des clés d'API, des configurations de base de données, etc.
+
+* controllers : le dossier controllers contient les fichiers qui définissent la logique de l'application. Ces fichiers sont responsables de la gestion de la logique de l'application, tels que la validation de données, la manipulation des modèles, etc.
+
+* models : le dossier models contient les fichiers qui définissent les modèles de données de l'application. Ces fichiers sont responsables de la gestion de la communication avec la base de données de l'application, tels que les requêtes SQL, la validation de données, etc.
+
+* routes : le dossier routes contient les fichiers qui définissent les routes de l'application. Ces fichiers sont responsables de la gestion des requêtes HTTP de l'application et de la communication entre les Controllers et les Views.
+
+* app.js : le fichier app.js est le point d'entrée de l'application. Il est responsable de l'initialisation des dépendances, de la configuration de l'application et de la définition des routes. Il peut également inclure la définition des middlewares.
+
+* server.js : le fichier server.js est responsable du lancement du serveur. Il crée une instance d'un serveur HTTP, écoute les requêtes sur un port spécifié et gère les erreurs.
 
 3. Diagramme de classes UML
 
