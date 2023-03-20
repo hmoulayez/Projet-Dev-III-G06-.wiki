@@ -33,6 +33,8 @@ Le code du backend est structuré autour des dossiers et fichiers suivants :
 
 * server.js : le fichier server.js est responsable du lancement du serveur. Il crée une instance d'un serveur HTTP, écoute les requêtes sur un port spécifié et gère les erreurs.
 
+* package.json : Ce fichier définit les dépendances de l'application et les scripts npm pour exécuter des tâches telles que le lancement de l'application ou la construction pour la production.
+
 3. Diagramme de classes UML
 
 ![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/UML.jpg)
