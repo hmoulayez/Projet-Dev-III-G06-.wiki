@@ -4,6 +4,11 @@
 
 ## 1. Justification du choix du framework JS
 
+Vue.js | ReactJs
+       | 
+       |
+
+
 Nous avons décidé d'utiliser Vue.js car il est de plus en plus populaire parmi les développeurs web pour sa facilité d'utilisation et sa flexibilité.
 
 Ensuite, Vue.js est basé sur le javascript comme Node.js que nous utilisons pour le backend. Vue.js est un des frameworks JavaScript les plus faciles à apprendre en raison de sa simplicité, il dispose aussi d'une documentation complète et bien organisée.
