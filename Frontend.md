@@ -6,9 +6,10 @@
 
 Vue.js                                              | ReactJs
 ---------------------------------- | ----------------------------------
- la simplicité et l’aspect optimal de la technologie | 
- les applications Vue sont extrêmement légères       
-
+ La simplicité et l’aspect optimal de la technologie | 
+ Les applications Vue sont extrêmement légères       |     
+ Moins de temps de développement                     |
+ Intégration facile
 
 Nous avons décidé d'utiliser Vue.js car il est de plus en plus populaire parmi les développeurs web pour sa facilité d'utilisation et sa flexibilité.
 
