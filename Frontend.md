@@ -12,11 +12,7 @@ Vue.js                                              | .
  Intégration facile
 une communication bidirectionnelle qui accélère la gestion des blocs HTML |
 
-Nous avons décidé d'utiliser Vue.js car il est de plus en plus populaire parmi les développeurs web pour sa facilité d'utilisation et sa flexibilité.
 
-Ensuite, Vue.js est basé sur le javascript comme Node.js que nous utilisons pour le backend. Vue.js est un des frameworks JavaScript les plus faciles à apprendre en raison de sa simplicité, il dispose aussi d'une documentation complète et bien organisée.
-
-Par après, Vue.js est réputé pour offrir de bonnes performances, la version 3 de Vue.js a été conçue pour être plus légère et plus rapide. Par exemple: Vue utilise la technique Virtual DOM (DOM virtuel) pour minimiser les mises à jour du DOM réel. Vue.js offre également des outils de développement et de débogage avancés, ce qui facilite l'identification et la résolution des problèmes de performance.
 
 ## 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 
