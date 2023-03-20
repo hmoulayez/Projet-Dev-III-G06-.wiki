@@ -4,7 +4,7 @@
 
 ## 1. Justification du choix du framework JS
 
-Vue.js                                              | ReactJs
+Vue.js                                              | 
 ---------------------------------- | ----------------------------------
  La simplicité et l’aspect optimal de la technologie | 
  Les applications Vue sont extrêmement légères       |     
