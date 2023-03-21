@@ -10,6 +10,7 @@ Si URL :
 * Fatima.Z, MariaDB vs MySQL – Principales différences, avantages et inconvénients, et plus encore, 06/01/2023, https://www.hostinger.fr/tutoriels/mariadb-vs-mysql, 15/03/2023 
 * https://appmaster.io/fr/blog/vuejs-vs-reagir-fr : Vue.js VS React js
 * https://mobiskill.fr/blog/conseils-emploi-tech/node-js-vs-react-js-lequel-choisir-pour-son-prochain-projet-js/ : Vue.js VS React js
+* https://www.educative.io/answers/what-is-the-difference-between-bootstrap-and-foundation : Bootstrap vs foundation
 
 Si document publié :
 
