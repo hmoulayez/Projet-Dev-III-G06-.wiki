@@ -4,13 +4,13 @@
 
 ## 1. Justification du choix du framework JS
 
-Vue.js                                              | .
+Vue.js                                              | React js
 ---------------------------------- | ----------------------------------
- La simplicité et l’aspect optimal de la technologie | 
- Les applications Vue sont extrêmement légères       |     
- Moins de temps de développement                     | 
+ La simplicité et l’aspect optimal de la technologie | Une courbe d’apprentissage ardue
+ Les applications Vue sont extrêmement légères       | Le code à écrire est très court   
+ Moins de temps de développement                     | il se met à jour plus rapidement
  Intégration facile
-une communication bidirectionnelle qui accélère la gestion des blocs HTML |
+une communication bidirectionnelle qui accélère la gestion des blocs HTML | Croissance accélérée
 
 
 
