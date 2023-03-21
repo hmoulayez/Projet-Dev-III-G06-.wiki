@@ -10,6 +10,7 @@ Si URL :
 * Fatima.Z, MariaDB vs MySQL – Principales différences, avantages et inconvénients, et plus encore, 06/01/2023, https://www.hostinger.fr/tutoriels/mariadb-vs-mysql, 15/03/2023 
 * https://appmaster.io/fr/blog/vuejs-vs-reagir-fr : Vue.js VS React js
 * https://mobiskill.fr/blog/conseils-emploi-tech/node-js-vs-react-js-lequel-choisir-pour-son-prochain-projet-js/ : ue.js VS React js
+
 Si document publié :
 
 * Auteur, titre, date de publication, éditeur, collection, #page
