@@ -24,9 +24,7 @@ Par après, Vue.js est réputé pour offrir de bonnes performances, la version 3
 
 ![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/Capture%20d%E2%80%99%C3%A9cran%202023-03-21%20223905.png)
 
-Vue.js est un framework basé sur JS qui reprend les principes du HTML et du **CSS**.
-
-Vue.js peut être utilisé en combinaison avec des bibliothèques CSS populaires telles que Bootstrap, Materialize, Tailwind CSS, etc. Cela permet aux développeurs de profiter des avantages des bibliothèques CSS tout en utilisant les composants Vue.js pour créer des interfaces utilisateur interactives et réactives.
+En conclusion, Bootstrap est un bon choix comme cadre pour les débutants et la création de sites Web simples mais réactifs. D'autre part, Foundation facilite la création de sites Web uniques et personnalisables mais peut être complexe pour les débutants.
 
 ## 3. Organisation du code
 
