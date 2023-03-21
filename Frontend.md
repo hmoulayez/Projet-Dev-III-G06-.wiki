@@ -9,7 +9,7 @@ Vue.js                                              | React js
  La simplicité et l’aspect optimal de la technologie | Une courbe d’apprentissage ardue
  Les applications Vue sont extrêmement légères       | Le code à écrire est très court   
  Moins de temps de développement                     | il se met à jour plus rapidement
- Intégration facile
+ Intégration facile                                  |  Compatibilité avec les versions précédentes
 une communication bidirectionnelle qui accélère la gestion des blocs HTML | Croissance accélérée
 
 
