@@ -5,8 +5,12 @@
 
 Le serveur Web est construit avec NodeJS et Express. Il gère les requêtes HTTP provenant du navigateur de l'utilisateur et communique avec l'application serveur et la base de données. L'application Serveur est également construite avec NodeJS et Express. Elle est responsable de la logique de l'application, y compris la gestion des requêtes reçues du serveur Web et la communication avec la base de données pour stocker et récupérer les données. La base de données est construite avec My sql. Elle stocke les informations sur les robes disponibles à la vente, les commandes passées et en cours et les infos client. Les composants Vus sont utilisés pour créer l'interface utilisateur de l'application. Ils sont exécutés dans le navigateur de l'utilisateur et interagissent avec le serveur Web via des requêtes HTTP.
 
-L'utilisateur interagit sur le site web avec son ordinateur. L'utilisateur appel des nouvelles page donc ses nouvelles pages sont demandés au serveur par le frontend, ensuite le serveur demande à la base de donnée les données nécessaires pour charger ces pages (par exemple : les images des robes). La base de donnée envoi les données nécessaires au serveur qui charge ces pages et les envois vers le frontend et l'utilisateur peut voir les nouvelles pages chargées qu'il a appelées et interagir avec elle.
-
+* L'utilisateur interagit sur le site web avec son ordinateur. 
+* L'utilisateur appel des nouvelles page donc ses nouvelles pages sont demandés au serveur par le frontend.
+* Ensuite, le serveur demande à la base de donnée les données nécessaires pour charger ces pages (par exemple : les images des robes et les descriptions). 
+* La base de donnée envoi les données nécessaires au serveur qui va charger ces pages 
+* Les pages sont envoyé vers le frontend. 
+* L'utilisateur peut voir les nouvelles pages chargées qu'il a appelées et interagir avec elle.
 
 # Backend
 
