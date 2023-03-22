@@ -12,7 +12,7 @@ Identifier les ressources que notre API doit exposer.
 * Commande
 * Collection
 * Catégorie
-* Mensuratioon
+* Mensuration
 * Avis
 
 # Définition des endpoints
