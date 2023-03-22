@@ -55,3 +55,5 @@ De plus MySQL est facile d’utilisation et pour un petit site web de vente de r
 
 
 [Architecture DB](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/Architecture_de_la_DB.pdf)
+
+Pour le diagramme de la base de donnée, nous avons créé une table produit qui représente chaque modèle de robe. chaque robe possède un nom, une description et des photos. Chaque modèle de robes est lié à une collection et à une catégorie. Un modèle peut aussi être relié à un ou plusieurs avis. Il y a aussi une table commande avec toutes les commandes passées ou en cours de préparation, chaque commande est liée à un modèle de robe et a un client. Une commande est liée aussi à des mensurations qui sont aussi liées à un client, mais la commande doit être bien lié à des mensurations, car un client peut avoir plusieurs mensurations (par exemple un client qui commande pour une autre personne avec des mensurations différentes). La table commande est reliée à une table statu qui indique l'avancement de la commande (en préparation, envoyée ...).
