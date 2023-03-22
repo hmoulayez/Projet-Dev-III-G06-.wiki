@@ -18,5 +18,5 @@ Identifier les ressources que notre API doit exposer.
 
 Pour chaque ressource, définir les endpoints qui permettent aux utilisateurs d'interagir avec cette ressource.
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/API.yml)
 
