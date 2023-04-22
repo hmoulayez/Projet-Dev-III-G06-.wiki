@@ -1,7 +1,6 @@
 # Architecture
 
-![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/architectur.png)
-
+![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/architecture.png)
 
 Le serveur Web est construit avec NodeJS et Express. Il gère les requêtes HTTP provenant du navigateur de l'utilisateur et communique avec l'application serveur et la base de données. L'application Serveur est également construite avec NodeJS et Express. Elle est responsable de la logique de l'application, y compris la gestion des requêtes reçues du serveur Web et la communication avec la base de données pour stocker et récupérer les données. La base de données est construite avec My sql. Elle stocke les informations sur les robes disponibles à la vente, les commandes passées et en cours et les infos client. Les composants Vus sont utilisés pour créer l'interface utilisateur de l'application. Ils sont exécutés dans le navigateur de l'utilisateur et interagissent avec le serveur Web via des requêtes HTTP.
 
