@@ -1,28 +1,32 @@
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]
+Pour l'organisation on s'organise en communiquant sur un groupe discorde et on essaye de faire une réunion en appel une fois par semaine pour se répartir le travail à faire pour le coaching suivant et faire le point sur l’avancement. Discorde est notre moyen principale de communication tous se fait sur le groupe.
 
 # Ambiance dans le groupe
 
-[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]
+Bonne ambiance au début mais ensuite avec les deux semaines de pause pendant Pâques il y a peut-être eu un peu de démotivation pour certain et il a eu un manque de communication ce qui a ralenti la progression du projet. Mais nous en avons parler pendant un coaching pour résoudre le problème.
 
 # Outils utilisés
 
 ## Git
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]
+Nous utilisons git pour le code de notre projet pour pouvoir le modifier ou ajouter des choses dessus quand on le souhait. Nous avons chacun une branche sur git pour déposer le projet après nos modifications
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches. Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous utilisons les backlogs de GitHub comme gestionnaire de tâche pour le projet pour la réalisation d'user story. Mais nous utilisons pas de gestionnaire de tâche pour les autres tâches comme la préparation du coaching, nous répartissons les tâches à faire sur le wiki avec discorde pour le coaching suivant.
 
 ## Gestionnaire de temps
 
+Nous utilisons Clockify comme gestionnaire de temps.
+
 ## Outils de communication et de partage
+
+Notre principal outil de communication et de partage est discorde tous se passent sur notre groupe discorde que ce soit les conversations écrites ou les appels en vocale.
 
 ## Outils de développement
 
-[IDE, extensions, test, etc...]
+Nous utilisons pour la plupart webstorme comme IDE
 
 ## Autres outils
 
