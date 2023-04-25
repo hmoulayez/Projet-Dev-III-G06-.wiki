@@ -1,11 +1,11 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1 [nom étud. 1]
+## US perso étudiant 1 [Habibou Moulaye Zeini]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill/)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
+* [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/5)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G06/EZ8Qao3sreVEr3bHb3dtTMEBhNwObzizt_ltgV-Z5xgetg?e=nqwErz)
 
 [Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]
 
