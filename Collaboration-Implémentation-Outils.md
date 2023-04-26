@@ -10,7 +10,7 @@ Bonne ambiance au début mais ensuite avec les deux semaines de pause pendant P�
 
 ## Git
 
-Nous utilisons git pour le code de notre projet pour pouvoir le modifier ou ajouter des choses dessus quand on le souhait. Nous avons chacun une branche sur git pour déposer le projet après nos modifications
+Nous utilisons git pour le code de notre projet pour pouvoir le modifier ou ajouter des choses dessus quand on le souhait. Il est convenu qu'une branche soit créée pour le développement de chaque US ou par groupe de US gérer par la meme personne.
 
 ## Gestionnaire de tâches
 
@@ -19,6 +19,8 @@ Nous utilisons les backlogs de GitHub comme gestionnaire de tâche pour le proje
 ## Gestionnaire de temps
 
 Nous utilisons Clockify comme gestionnaire de temps.
+
+[Lien vers le résumé sur clockify](https://app.clockify.me/reports/summary?start=2023-01-01T00:00:00.000Z&end=2023-12-31T23:59:59.999Z&deletedUserIds=undefined&deletedUserIds=63f674525d4a29276a070254&deletedUserIds=undefined&deletedUserIds=63f674525d4a29276a070254)
 
 ## Outils de communication et de partage
 
@@ -35,3 +37,5 @@ Nous utilisons pour la plupart webstorme comme IDE
 # Qualité du code
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+
+Nos noms de variables sont en français avec des camelCase pour les noms composés. Les noms de fonctions sont en anglais avec également des CamelCase. Le linter utilisé est celui par proposé par défaut par Webstorm (ESLint). Nous n'y avons pas apporté de modifications particulières.
