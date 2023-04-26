@@ -57,7 +57,7 @@ Description du déroulement d'une demande de devis :
 
 * Le client accède à l'interface utilisateur de l'application web via le navigateur web. L'interface utilisateur est constituée de plusieurs vues (views) qui permettent au client de naviguer et d'interagir avec l'application. 
 * Le client navigue à travers les vues de l'application pour trouver la section dédiée aux demandes de devis. Cette section contient un formulaire qui permet au client de saisir les informations de base pour la demande de devis.
-* Le client remplit le formulaire de demande de devis et soumet la demande en cliquant sur le bouton "envoyer". Les données saisies par le client sont envoyées à l'application backend via une requête HTTP POST.
-* L'application backend reçoit la demande de devis et la traite à travers les controllers. Pour rappel, les controllers sont responsables de la logique et de la gestion des données de l'application (authentification, droit, etc.).
+* Le client remplit le formulaire de demande de devis et soumet la demande en cliquant sur le bouton "envoyer". Les données saisies par le client sont envoyées au backend via une requête HTTP POST.
+* Le backend reçoit la demande de devis et la traite à travers les controllers. Pour rappel, les controllers sont responsables de la logique et de la gestion des données de l'application (authentification, droit, etc.).
 * Les données de la demande de devis sont stockées dans la base de données pour traitement ultérieur. Les models représentent les données de l'application et gèrent leur stockage et leur récupération à partir de la base de données.
 * Le backend envoie une réponse au client pour confirmer la réception de la demande de devis. Cette réponse est constituée d’une notification à l'écran et éventuellement un e-mail de confirmation envoyé à l'adresse e-mail fournie par le client. Au même moment, une notification est envoyée au gérant afin de prendre en charge le devis. 
