@@ -10,7 +10,10 @@
 ### 2. Présentation de la US individuelle
 
 * [lien vers la vidéo de présentation sur Teams (1)](https://ephec.sharepoint.com/:v:/s/DEVIII-ProjetWeb2023-Etudiants-G06/EbwKUjOBLtNEv0XeNjFHLpgB4Mb2Wper-7JRw2BKdiVchA?e=RagTYH)
+
 * [lien vers la vidéo de présentation sur Teams (2)](https://ephec.sharepoint.com/:v:/s/DEVIII-ProjetWeb2023-Etudiants-G06/ESyKMEPSVD1Em7CNoUC9PTgBqROznQem_d-r8QxxaIlUsw?e=n0Gk7Y)
+
+Remarque: Mes deux vidéos ci-dessus sont complémentaires et font ensemble les 10 minutes.
 
 [La vidéo ne doit pas dépasser 10 min.
 
