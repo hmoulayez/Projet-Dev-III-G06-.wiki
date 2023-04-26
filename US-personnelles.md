@@ -5,20 +5,14 @@
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/5)
-* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G06/EZ8Qao3sreVEr3bHb3dtTMEBhNwObzizt_ltgV-Z5xgetg?e=nqwErz)
-
-[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]
-
-[Pour chaque étudiant :
-
-* mettre le lien vers sa US personnelle
-* mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G06/EZb8wcHASEtMtEZZR8Mc_LUBb852yrAq8H4cxhvkSMjQrg?e=JwNXre)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
+* [lien vers la vidéo de présentation sur Teams (1)](https://ephec.sharepoint.com/:v:/s/DEVIII-ProjetWeb2023-Etudiants-G06/EbwKUjOBLtNEv0XeNjFHLpgB4Mb2Wper-7JRw2BKdiVchA?e=RagTYH)
+* [lien vers la vidéo de présentation sur Teams (2)](https://ephec.sharepoint.com/:v:/s/DEVIII-ProjetWeb2023-Etudiants-G06/ESyKMEPSVD1Em7CNoUC9PTgBqROznQem_d-r8QxxaIlUsw?e=n0Gk7Y)
 
-[Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
+[La vidéo ne doit pas dépasser 10 min.
 
 Cette vidéo doit contenir :
 
@@ -31,7 +25,9 @@ Cette vidéo doit contenir :
 
 ### 3. Bilan
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ].
+
+Pour le moment, je me suis surtout concentré sur la logique de cette US. Le rendu sera très certainement amélioré au fil du projet. La logique aussi est susceptible de varier légèrement en fonction des besoins futurs. La principale difficulté rencontrée a été la gestion de variable partagée entre le code javascript et le code html. Au début ce n'a pas du tout été évident, mais avec quelques recherches sur le net et quelques tutos, tout s'est bien passé.
 
 ## US perso étudiant 2 [nom étud. 2]
 
