@@ -32,11 +32,11 @@ Cette vidéo doit contenir :
 
 Pour le moment, je me suis surtout concentré sur la logique de cette US. Le rendu sera très certainement amélioré au fil du projet. La logique aussi est susceptible de varier légèrement en fonction des besoins futurs. La principale difficulté rencontrée a été la gestion de variable partagée entre le code javascript et le code html. Au début ce n'a pas du tout été évident, mais avec quelques recherches sur le net et quelques tutos, tout s'est bien passé.
 
-## US perso étudiant 2 [nom étud. 2]
+## US perso étudiant 2 [Chennaoui Marwa]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill/)
+* [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/9)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
 ### 2. Présentation de la US individuelle
