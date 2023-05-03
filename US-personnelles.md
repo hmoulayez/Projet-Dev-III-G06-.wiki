@@ -48,7 +48,7 @@ Pour le moment, je me suis surtout concentré sur la logique de cette US. Le ren
 ## US perso étudiant 3 [Verkyndt Jérôme]
 
 ### 1. Analyse de la US individuelle
-* [lien vers la description de la US](https://url_to_fill/)
+* [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/13)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
 ### 2. Présentation de la US individuelle
