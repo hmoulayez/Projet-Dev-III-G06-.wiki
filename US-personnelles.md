@@ -45,7 +45,7 @@ Pour le moment, je me suis surtout concentré sur la logique de cette US. Le ren
 
 ### 3. Bilan
 
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 3 [Verkyndt Jérôme]
 
 ### 1. Analyse de la US individuelle
 * [lien vers la description de la US](https://url_to_fill/)
