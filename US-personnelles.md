@@ -37,7 +37,7 @@ Pour le moment, je me suis surtout concentré sur la logique de cette US. Le ren
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/9)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G06/Documents%20partages/G06%20-%20Robes/vid%C3%A9os/G06_Validation-US_Marwa_Chennaoui_Page_De_Contact.xlsx?d=wb1bf0d0be05c48c9b441e84b0cda0615&csf=1&web=1&e=TOegNg)
 
 ### 2. Présentation de la US individuelle
 
