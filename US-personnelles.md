@@ -45,6 +45,12 @@ Pour le moment, je me suis surtout concentré sur la logique de cette US. Le ren
 
 ### 3. Bilan
 
+J'ai eu quelques difficultés rencontrées en cours de route. Au début, la concentration s'est portée sur la création du frontend de la page, mais cela a entraîné une négligence du développement du backend pour le formulaire de contact.
+Malheureusement, cette négligence a engendré divers problèmes lors de l'envoi des e-mails à partir du formulaire, ce qui a été une source de frustration et de remise en question. Cependant, au lieu de me laisser abattre, j'ai consacré mes efforts à résoudre ces erreurs.
+
+En fin de compte, l'implémentation de la page de contact a été un apprentissage précieux sur l'importance d'une planification adéquate du développement, ainsi que sur la nécessité de prendre en compte tous les aspects d'un projet
+## US perso étudiant 4 [nom étud. 4]
+
 ## US perso étudiant 3 [Verkyndt Jérôme]
 
 ### 1. Analyse de la US individuelle
@@ -56,11 +62,7 @@ Pour le moment, je me suis surtout concentré sur la logique de cette US. Le ren
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
 * 3. Bilan
-J'ai eu quelques difficultés rencontrées en cours de route. Au début, la concentration s'est portée sur la création du frontend de la page, mais cela a entraîné une négligence du développement du backend pour le formulaire de contact.
-Malheureusement, cette négligence a engendré divers problèmes lors de l'envoi des e-mails à partir du formulaire, ce qui a été une source de frustration et de remise en question. Cependant, au lieu de me laisser abattre, j'ai consacré mes efforts à résoudre ces erreurs.
 
-En fin de compte, l'implémentation de la page de contact a été un apprentissage précieux sur l'importance d'une planification adéquate du développement, ainsi que sur la nécessité de prendre en compte tous les aspects d'un projet
-## US perso étudiant 4 [nom étud. 4]
 
 ### 1. Analyse de la US individuelle
 * [lien vers la description de la US](https://url_to_fill/)
