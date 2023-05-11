@@ -34,6 +34,8 @@ Cette vidéo doit contenir :
 
 Pour le moment, je me suis surtout concentré sur la logique de cette US. Le rendu sera très certainement amélioré au fil du projet. La logique aussi est susceptible de varier légèrement en fonction des besoins futurs. La principale difficulté rencontrée a été la gestion de variable partagée entre le code javascript et le code html. Au début ce n'a pas du tout été évident, mais avec quelques recherches sur le net et quelques tutos, tout s'est bien passé.
 
+PS : En voulant faire des test à la dernière minute, j'ai fais crasher tout mon code. Du coup, plus le temps de refaire une vidéo montrant le deroulement des test. Une partie des tests a déjà étét montrée au coach durant me coaching
+
 ## US perso étudiant 2 [Chennaoui Marwa]
 
 ### 1. Analyse de la US individuelle
