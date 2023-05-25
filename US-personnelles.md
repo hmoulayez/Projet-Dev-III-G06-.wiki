@@ -59,18 +59,10 @@ En fin de compte, l'implémentation de la page de contact a été un apprentissa
 
 ### 1. Analyse de la US individuelle
 * [lien vers la description de la US](https://github.com/hmoulayez/Projet-Dev-III-G06-/issues/13)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants/Documents%20partages/General/workshops/Description%20d%27une%20User%20Story/D%C3%A9p%C3%B4t%20des%20US%20avant%20la%20fin%20du%20workshop/Workshop-US_Je%CC%81ro%CC%82me-Verkyndt.xlsx?d=w56f540d50bfa4d7e90b33b7afeb1ff60&csf=1&web=1&e=7a6ZTd)
 
 ### 2. Présentation de la US individuelle
 
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
-* 3. Bilan
-
-
-### 1. Analyse de la US individuelle
-* [lien vers la description de la US](https://url_to_fill/)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-### 2. Présentation de la US individuelle
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 ### 3. Bilan
