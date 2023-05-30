@@ -63,6 +63,6 @@ En fin de compte, l'implémentation de la page de contact a été un apprentissa
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G06/Documents%20partages/G06%20-%20Robes/vid%C3%A9os/G06_Video-US03_Verkyndt-Je%CC%81ro%CC%82me_GestionDuCatalogue.mp4?csf=1&web=1&e=GW7HnF)
 
 ### 3. Bilan
