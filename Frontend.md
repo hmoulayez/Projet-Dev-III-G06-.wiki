@@ -60,7 +60,7 @@ _Ceci est une structure générique qui sera adaptée en fonction de nos besoins
 
 ## 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/95857346/9133c066-59ba-4ff7-a7d0-7de6e530b9de)
 
 ## 5. Fonctionnement
 Description du déroulement d'une demande de devis :
