@@ -42,7 +42,12 @@ Pour chaque ressource, définir les endpoints qui permettent aux utilisateurs d'
 
 Outil : Postman
 
-Explications :
+## Explications :
+
 Postman est une plate-forme web très populaire utilisée pour développer et tester des API. Il offre de nombreux avantages, notamment la possibilité de collaborer efficacement sur un projet API. La fonctionnalité de collaboration permet à plusieurs développeurs de travailler ensemble sur une même API, ce qui favorise une création, une itération et un test plus rapides et plus efficaces.
 
 Un autre avantage majeur de Postman est qu'il est gratuit, ce qui en fait un choix attrayant pour notre projet. Avec ses fonctionnalités avancées et sa facilité d'utilisation, il offre une solution bénéfique pour nos besoins sans nécessiter de frais supplémentaires.
+
+## Exemple d'utilisation : 
+
+![image](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/95857346/00ebba6a-7425-4fdb-8e29-43678f314e05)
