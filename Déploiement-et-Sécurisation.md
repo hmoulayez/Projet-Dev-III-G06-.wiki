@@ -40,14 +40,10 @@ Le frontend est déployé grâce à la plateforme Render. Pour ce faire, il fall
 
 ## Analyse de la sécurité
 
-### Biens à protéger
+### La DB
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
 
-* Le code,
-* la DB
-* et le serveur. ]
-
-### Risques
+#### Risques
 
 [Pour chaque élément, indiquez :
 
@@ -56,13 +52,54 @@ Le frontend est déployé grâce à la plateforme Render. Pour ce faire, il fall
 * et quel impact de l'attaque qui résulterait de cette menace.
 Classez ces menaces en fonction du risque.]
 
-### Contre-mesures
+#### Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
 
-### Suivi de la sécurisation
+#### Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+
+### Le serveur
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
+
+#### Risques
+
+[Pour chaque élément, indiquez :
+
+* quelles menaces risquent de l'impacter,
+* avec quelle probabilité
+* et quel impact de l'attaque qui résulterait de cette menace.
+Classez ces menaces en fonction du risque.]
+
+#### Contre-mesures
+
+[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
+
+#### Suivi de la sécurisation
+
+[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+
+### Le code
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
+
+#### Risques
+
+[Pour chaque élément, indiquez :
+
+* quelles menaces risquent de l'impacter,
+* avec quelle probabilité
+* et quel impact de l'attaque qui résulterait de cette menace.
+Classez ces menaces en fonction du risque.]
+
+#### Contre-mesures
+
+[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
+
+#### Suivi de la sécurisation
+
+[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+
 
 ## Validation de la sécurité
 
