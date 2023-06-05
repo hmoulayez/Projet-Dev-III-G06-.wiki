@@ -38,3 +38,10 @@ Pour chaque ressource, définir les endpoints qui permettent aux utilisateurs d'
 
 [Lien vers la liste des endpoints documentés](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/API.yml)
 
+#outils de test de  l'API
+
+Outil : Postman
+Explications :
+Postman est une plate-forme web très populaire utilisée pour développer et tester des API. Il offre de nombreux avantages, notamment la possibilité de collaborer efficacement sur un projet API. La fonctionnalité de collaboration permet à plusieurs développeurs de travailler ensemble sur une même API, ce qui favorise une création, une itération et un test plus rapides et plus efficaces.
+
+Un autre avantage majeur de Postman est qu'il est gratuit, ce qui en fait un choix attrayant pour notre projet. Avec ses fonctionnalités avancées et sa facilité d'utilisation, il offre une solution bénéfique pour nos besoins sans nécessiter de frais supplémentaires.
