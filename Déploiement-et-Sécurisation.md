@@ -120,20 +120,42 @@ Dans notre cas,  notre DB est hébergée chez Google Cloud et c'est eux qui s'oc
 * Utiliser des outils de sécurité pour détecter les attaques par injection de code et les bloquer.
 
 ### Le code
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
 
 #### Risques
 
-[Pour chaque élément, indiquez :
+* **Vulnérabilités de validation et de filtrage des entrées** : Ne pas valider ou filtrer correctement les entrées utilisateur peut permettre l'injection de code malveillant, comme les attaques par injection SQL ou les attaques par script intersite (XSS).
 
-* quelles menaces risquent de l'impacter,
-* avec quelle probabilité
-* et quel impact de l'attaque qui résulterait de cette menace.
-Classez ces menaces en fonction du risque.]
+* **Gestion incorrecte des sessions et de l'authentification** : Une mauvaise gestion des sessions peut permettre à un attaquant d'accéder à des comptes d'utilisateurs ou de voler des informations sensibles. L'absence de contrôles d'authentification solides peut permettre à des utilisateurs non autorisés d'accéder à des ressources ou des fonctionnalités réservées aux utilisateurs authentifiés.
+
+* **Vulnérabilités de gestion des erreurs** : L'affichage d'informations sensibles ou de messages d'erreur détaillés peut aider un attaquant à identifier des points faibles dans l'application. Une gestion incorrecte des erreurs peut conduire à des fuites d'informations ou à une mauvaise manipulation des erreurs, facilitant ainsi les attaques.
+
+* **Vulnérabilités de contrôle d'accès** : Des contrôles d'accès insuffisants ou mal configurés peuvent permettre à des utilisateurs non autorisés d'accéder à des ressources ou des fonctionnalités sensibles. L'absence de vérification des autorisations peut permettre à un utilisateur d'effectuer des actions qu'il ne devrait pas être autorisé à effectuer.
+
+* **Exposition des données sensibles** : Stocker ou transmettre des données sensibles sans les protéger adéquatement peut entraîner des fuites d'informations ou des accès non autorisés. Le stockage inapproprié des mots de passe, des identifiants d'API ou d'autres informations sensibles peut permettre à un attaquant d'y accéder facilement.
 
 #### Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
+* **Vulnérabilités de validation et de filtrage des entrées** :
+  * Valider et filtrer toutes les entrées utilisateur, en utilisant des techniques telles que la validation côté client et côté serveur, l'échappement des caractères spéciaux, et l'utilisation de requêtes paramétrées pour les bases de données.
+  * Utiliser des bibliothèques de validation de confiance pour faciliter la validation des données.
+
+* **Gestion incorrecte des sessions et de l'authentification** :
+  * Utiliser des protocoles d'authentification solides, tels que OAuth, JWT (JSON Web Tokens), ou l'authentification à deux facteurs.
+  * Gérer les sessions de manière sécurisée, en utilisant des identifiants de session aléatoires et en les stockant de manière sécurisée, par exemple dans des cookies sécurisés ou des sessions gérées côté serveur.
+
+* **Vulnérabilités de gestion des erreurs** :
+  * Ne pas afficher d'informations sensibles ou de messages d'erreur détaillés aux utilisateurs.
+  * Logger les erreurs de manière appropriée, sans exposer d'informations sensibles, et mettre en place des mécanismes de gestion des erreurs appropriés pour éviter les fuites d'informations.
+
+* **Vulnérabilités de contrôle d'accès** :
+  * Mettre en place un système de contrôle d'accès basé sur les rôles et les autorisations, en s'assurant que seuls les utilisateurs autorisés peuvent accéder aux ressources et aux fonctionnalités spécifiques.
+  * Effectuer des vérifications d'autorisation à chaque fois qu'une action sensible est effectuée
+
+* **Exposition des données sensibles** :
+  * Chiffrer les données sensibles, en particulier lorsqu'elles sont stockées ou transmises.
+  * Suivre les meilleures pratiques de sécurité pour le stockage des mots de passe, telles que le hachage des mots de passe avec des algorithmes forts et l'ajout d'un sel pour renforcer la sécurité.
+
+De façon générale, nous avons implémenter peu, voire pas assez de politiques en matières de sécurité du code. Par exemple, les règles dans les formulaires ne sont pas assez strict afin d'obliger les utilisateurs en entrer le bon format. La gestion est parfois faites au niveau du serveur. Par ailleurs, nos messages d'erreurs sont assez succincts et ne risque pas de donner trop d'informations à un utilisateur mal intentionnée. 
 
 #### Suivi de la sécurisation
 
