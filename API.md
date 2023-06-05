@@ -38,7 +38,7 @@ Pour chaque ressource, définir les endpoints qui permettent aux utilisateurs d'
 
 [Lien vers la liste des endpoints documentés](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/API.yml)
 
-#outils de test de  l'API
+# Outils de test de  l'API
 
 Outil : Postman
 Explications :
