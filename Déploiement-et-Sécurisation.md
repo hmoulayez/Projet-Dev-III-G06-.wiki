@@ -86,12 +86,20 @@ Dans notre cas,  notre DB est hébergée chez Google Cloud et c'est eux qui s'oc
 #### Risques
 
 * **Vulnérabilités logicielles** : Les serveurs web utilisent divers logiciels et frameworks qui peuvent contenir des vulnérabilités connues. Si ces vulnérabilités ne sont pas corrigées ou si le serveur n'est pas régulièrement mis à jour, il peut être exposé à des attaques.
+  * Probabilité : 6/10
+  * Impact : 7/10
 
 * **Attaques par injection** : Les attaques par injection, telles que les attaques SQL ou les attaques par injection de code, sont courantes sur les serveurs web. Elles permettent aux attaquants d'exécuter du code malveillant ou de manipuler la base de données.
+  * Probabilité : 5/10
+  * Impact : 10/10
 
 * **Accès non autorisé** : Les serveurs web peuvent être vulnérables à des attaques d'authentification, telles que les mots de passe faibles, les identifiants par défaut non modifiés ou les vulnérabilités dans les mécanismes d'authentification.
+  * Probabilité : 2/10
+  * Impact : 10/10
 
 * **Déni de service (DDoS)** : Les attaques par déni de service visent à rendre le serveur web indisponible en submergeant le serveur avec un trafic excessif ou des requêtes malveillantes.
+  * Probabilité : 5/10
+  * Impact : 8/10
 
 #### Contre-mesures
 
@@ -123,15 +131,25 @@ Dans notre cas,  notre DB est hébergée chez Google Cloud et c'est eux qui s'oc
 
 #### Risques
 
-* **Vulnérabilités de validation et de filtrage des entrées** : Ne pas valider ou filtrer correctement les entrées utilisateur peut permettre l'injection de code malveillant, comme les attaques par injection SQL ou les attaques par script intersite (XSS).
+* **Vulnérabilités de validation et de filtrage des entrées** : Ne pas valider ou filtrer correctement les entrées utilisateur peut permettre l'injection de code malveillant, comme les attaques par injection SQL.
+  * Probabilité : 8/10
+  * Impact : 9/10
 
 * **Gestion incorrecte des sessions et de l'authentification** : Une mauvaise gestion des sessions peut permettre à un attaquant d'accéder à des comptes d'utilisateurs ou de voler des informations sensibles. L'absence de contrôles d'authentification solides peut permettre à des utilisateurs non autorisés d'accéder à des ressources ou des fonctionnalités réservées aux utilisateurs authentifiés.
+  * Probabilité : 3/10
+  * Impact : 9/10
 
 * **Vulnérabilités de gestion des erreurs** : L'affichage d'informations sensibles ou de messages d'erreur détaillés peut aider un attaquant à identifier des points faibles dans l'application. Une gestion incorrecte des erreurs peut conduire à des fuites d'informations ou à une mauvaise manipulation des erreurs, facilitant ainsi les attaques.
+  * Probabilité : 8/10
+  * Impact : 7/10
 
 * **Vulnérabilités de contrôle d'accès** : Des contrôles d'accès insuffisants ou mal configurés peuvent permettre à des utilisateurs non autorisés d'accéder à des ressources ou des fonctionnalités sensibles. L'absence de vérification des autorisations peut permettre à un utilisateur d'effectuer des actions qu'il ne devrait pas être autorisé à effectuer.
+  * Probabilité : 3/10
+  * Impact : 9/10
 
 * **Exposition des données sensibles** : Stocker ou transmettre des données sensibles sans les protéger adéquatement peut entraîner des fuites d'informations ou des accès non autorisés. Le stockage inapproprié des mots de passe, des identifiants d'API ou d'autres informations sensibles peut permettre à un attaquant d'y accéder facilement.
+  * Probabilité : 2/10
+  * Impact : 8/10
 
 #### Contre-mesures
 
@@ -159,7 +177,6 @@ De façon générale, nous avons implémenter peu, voire pas assez de politiques
 
 #### Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
 
 ## Validation de la sécurité
