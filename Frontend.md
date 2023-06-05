@@ -22,7 +22,26 @@ Par après, Vue.js est réputé pour offrir de bonnes performances, la version 3
 
 ## 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 
-![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/wiki_images/Capture%20d%E2%80%99%C3%A9cran%202023-03-21%20223905.png)
+|       | Bootstrap                                                      | Foundation                                                     |
+|-------|----------------------------------------------------------------|---------------------------------------------------------------|
+| Utilisation      | Large adoption dans le développement web, utilisé par de nombreux projets.   | Utilisé par des projets web populaires, mais avec une adoption moins répandue que Bootstrap. |
+| Flexibilité      | Offre une grande flexibilité avec de nombreuses options de personnalisation.       | Propose également une flexibilité, mais avec un ensemble de fonctionnalités plus structuré. |
+| Composants      | Dispose d'un large éventail de composants prêts à l'emploi.                   | Propose une variété de composants prêts à l'emploi avec un accent sur la modularité. |
+| Responsivité     | Met l'accent sur la responsivité, offrant une mise en page réactive adaptée à tous les appareils.    | Met également l'accent sur la responsivité avec une approche similaire pour une expérience utilisateur cohérente sur différents appareils. |
+| Documentation      | Bénéficie d'une documentation complète et bien organisée, avec une large communauté de soutien. | Dispose également d'une documentation complète, bien que la communauté de soutien puisse être légèrement moins importante que celle de Bootstrap. |
+| Personnalisation     | Facilite la personnalisation grâce à de nombreuses options de personnalisation et à une large gamme de thèmes disponibles.    | Offre également des options de personnalisation, bien que l'accent soit mis sur une approche plus structurée. |
+| Performances      | Réputé pour ses performances rapides et optimisées.        | Connu pour ses performances solides, mais peut nécessiter une optimisation supplémentaire dans certains cas. |
+| Support des navigateurs      | Prise en charge complète des navigateurs modernes, y compris les versions mobiles.    | Prend également en charge les navigateurs modernes, mais peut nécessiter des ajustements supplémentaires pour une prise en charge complète des versions mobiles. |
+
+Dans le tableau comparatif, Bootstrap se distingue par sa large adoption et sa popularité dans le développement web. Il offre une grande flexibilité avec de nombreuses options de personnalisation, ce qui vous permet de créer des interfaces personnalisées selon vos besoins spécifiques. Bootstrap dispose d'un vaste éventail de composants prêts à l'emploi, facilitant ainsi le développement rapide et efficace d'interfaces utilisateur attrayantes.
+
+En ce qui concerne la responsivité, Bootstrap met l'accent sur la création de mises en page réactives qui s'adaptent à tous les appareils, offrant ainsi une expérience utilisateur cohérente sur différentes plateformes. La documentation de Bootstrap est complète et bien organisée, accompagnée d'une large communauté de soutien prête à aider et à partager des ressources utiles.
+
+Bootstrap facilite également la personnalisation grâce à ses nombreuses options de personnalisation et à sa vaste collection de thèmes disponibles. En termes de performances, Bootstrap est réputé pour sa rapidité et son optimisation.
+
+Enfin, Bootstrap assure une prise en charge complète des navigateurs modernes, y compris les versions mobiles, ce qui garantit une compatibilité étendue pour votre application ou votre site web.
+
+Veuillez noter que cette comparaison met en avant les avantages de Bootstrap, mais il est important de choisir le framework qui convient le mieux à votre projet en fonction de vos besoins spéc
 
 En conclusion, Bootstrap est un bon choix comme cadre pour les débutants et la création de sites Web simples mais réactifs. D'autre part, Foundation facilite la création de sites Web uniques et personnalisables mais peut être complexe pour les débutants.
 
