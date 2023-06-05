@@ -82,24 +82,42 @@ Dans notre cas,  notre DB est hébergée chez Google Cloud et c'est eux qui s'oc
 
 
 ### Le serveur
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
 
 #### Risques
 
-[Pour chaque élément, indiquez :
+* **Vulnérabilités logicielles** : Les serveurs web utilisent divers logiciels et frameworks qui peuvent contenir des vulnérabilités connues. Si ces vulnérabilités ne sont pas corrigées ou si le serveur n'est pas régulièrement mis à jour, il peut être exposé à des attaques.
 
-* quelles menaces risquent de l'impacter,
-* avec quelle probabilité
-* et quel impact de l'attaque qui résulterait de cette menace.
-Classez ces menaces en fonction du risque.]
+* **Attaques par injection** : Les attaques par injection, telles que les attaques SQL ou les attaques par injection de code, sont courantes sur les serveurs web. Elles permettent aux attaquants d'exécuter du code malveillant ou de manipuler la base de données.
+
+* **Accès non autorisé** : Les serveurs web peuvent être vulnérables à des attaques d'authentification, telles que les mots de passe faibles, les identifiants par défaut non modifiés ou les vulnérabilités dans les mécanismes d'authentification.
+
+* **Déni de service (DDoS)** : Les attaques par déni de service visent à rendre le serveur web indisponible en submergeant le serveur avec un trafic excessif ou des requêtes malveillantes.
 
 #### Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
+* **Vulnérabilités logicielles** :
+  * Mettre à jour régulièrement tous les logiciels et frameworks utilisés sur le serveur.
+  * Suivre les recommandations de sécurité des fournisseurs et appliquer les correctifs de sécurité rapidement.
+  * Utiliser un système de gestion des vulnérabilités pour surveiller les vulnérabilités connues et prendre des mesures appropriées.
+
+* **Attaques par injection** :
+  * Utiliser des requêtes préparées ou des mécanismes d'ORM pour éviter les attaques SQL.
+  * Appliquer une validation et une filtration rigoureuses des entrées utilisateur.
+  
+
+* **Accès non autorisé** :
+  * Utiliser des mots de passe forts et uniques pour tous les comptes d'accès au serveur.
+  * Mettre en œuvre des mécanismes d'authentification solides, tels que l'authentification à deux facteurs.
+
+* **Déni de service (DDoS)** : 
+  * Utiliser un pare-feu pour filtrer le trafic indésirable et bloquer les attaques DDoS.
+  * Mettre en place des mécanismes de surveillance du trafic et de détection précoce des attaques DDoS.
+  
 
 #### Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+* Utiliser des services de protection DDoS pour absorber et atténuer les attaques.
+* Utiliser des outils de sécurité pour détecter les attaques par injection de code et les bloquer.
 
 ### Le code
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
