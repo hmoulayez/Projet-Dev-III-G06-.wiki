@@ -2,11 +2,13 @@
 
 ## Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Nous avons choisi d'héberger notre serveur chez AWS. Plus précisément, nous utilisons le service Lightsail d'AWS. C'est un service qui est préconfiguré pour le type d'environnement que l'on souhaite utilisé. Dans notre cas nous l'utilisons sous Linux adapté à Nodejs. Il y a un serveur Apache qui tourne derrière que nous ne gérons pas directement. Cependant, nous pouvons le faire en cas de besoin. Par exemple, pour le mapping des ports et la redirection de requetes http en https, nous avons du intervenir directement sur le serveur Apache.   Ce choix se justifie surtout par le fait que notre application est d'assez petite taille et est destiné à un petite entreprise. Dans un premier temps, nous n'avons pas besoin de configuration particulièrement poussée pour les besoins de l'application. Cependant, si le besoin évolue à l'avenir, il n'y a aucun contrainte à configurer le serveur de façon adéquate. Le prix est également un des facteurs déterminant pour ce choix. En tant que nouveau clients, nous avons un an de service gratuit et ensuite nous pourrions choisir la tarification qui nous convient. De plus, Ligthsail propose une garantie de disponibilité de 99%. Cela est rendu possible grâce à la redondance de l'infrastructure. En plus de la sécurité qui est également garanti, il existe un support technique disponible 24/24. Lightsail ne prend en charge que notre Backend. 
+Pour le frontend, nous utilisons Render qui est une plateforme adapté au déploiement d'application Vuejs. L'utilisation de la plateforme est gratuite en dessous d'une certaine limite d'utilisation. 
 
 ## Technique de déploiement
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
+Avec Lightsail, le déploiment se passe de façon assez simple. On crée une nouvelle instance. Dans notre cas, c'est une instance Linux adapté au déploiment d'application NodeJS. Une fois que la machine est crée et démarrer, il faut cloner le repository git sur la VM. Après avoir installer les dépendances nécessaires, le serveur peut déjà etre lance par un simple 'npm run start'. Cependant, avec cette commande, il s'arretera à chaque fois que l'on fermera le terminal de connexion. Pour le lancer de façon permanente, il faut utiliser la commande 'forever' qui grantit la disponibilité du serveur en tout moment meme quand l'instance est redémarreé. 
 
 # Sécurisation
 
