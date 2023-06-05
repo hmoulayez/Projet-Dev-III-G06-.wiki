@@ -8,7 +8,11 @@ Pour le frontend, nous utilisons Render qui est une plateforme adapté au déplo
 ## Technique de déploiement
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
-Avec Lightsail, le déploiment se passe de façon assez simple. On crée une nouvelle instance. Dans notre cas, c'est une instance Linux adapté au déploiment d'application NodeJS. Une fois que la machine est crée et démarrer, il faut cloner le repository git sur la VM. Après avoir installer les dépendances nécessaires, le serveur peut déjà etre lance par un simple 'npm run start'. Cependant, avec cette commande, il s'arretera à chaque fois que l'on fermera le terminal de connexion. Pour le lancer de façon permanente, il faut utiliser la commande 'forever' qui grantit la disponibilité du serveur en tout moment meme quand l'instance est redémarreé. 
+Avec Lightsail, le déploiment se passe de façon assez simple. Les étapes sont les suivantes : 
+1. **Créer une nouvelle instance**. Dans notre cas, c'est une instance Linux adapté au déploiement d'application NodeJS.
+2. **Cloner le repository git sur la VM**. 
+3. **Lancer le serveur**. Après avoir installer les dépendances nécessaires, le serveur peut déjà être lance par un simple 'npm run start'. Cependant, avec cette commande, il s'arrêtera à chaque fois que l'on fermera le terminal de connexion. Pour le lancer de façon permanente, il faut utiliser la commande 'forever' qui garantit la disponibilité du serveur en tout moment meme quand l'instance est redémarrée. 
+4. **Ouvrir le port** sur lequel on souhaite que notre serveur soit joignable. Un peu plus loin, on verra que cette étape n'est pas nécessaire et n'est pas la bonne manière de faire. Pour rappel, les ports 80 et 443 sont ouvert par défaut sur Lightsail. On oeut soit les utiliser ou en ouvrir d'autre. 
 
 # Sécurisation
 
