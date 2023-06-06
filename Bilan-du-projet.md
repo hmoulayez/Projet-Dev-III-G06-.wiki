@@ -4,7 +4,7 @@
 
 En ce qui concerne la satisfaction du client, bien que nous n'ayons pas atteint l'objectif de finaliser complètement l'application, le client a exprimé sa satisfaction pour les fonctionnalités réalisées jusqu'à présent. Nous avons pu répondre à ses attentes initiales et il est conscient des limitations liées à notre effectif réduit. Cependant, il est important de maintenir une communication ouverte avec le client pour l'informer des ajustements et des délais supplémentaires nécessaires pour achever le projet.
 
-Quant à nous, en tant qu'équipe, nous avons pu mettre en pratique nos compétences techniques, travailler en étroite collaboration et relever les défis rencontrés. Cela nous a permis d'acquérir une expérience précieuse dans le développement d'applications web. 
+Quant à nous, en tant qu'équipe, nous avons pu mettre en pratique nos compétences techniques, relever les défis rencontrés. Cela nous a permis d'acquérir une expérience précieuse dans le développement d'applications web. 
 
 nous pourrions envisager d'ajouter les éléments suivants :
 
