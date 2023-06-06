@@ -1,5 +1,6 @@
 # Déploiement
 
+![Schéma infra](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/92788810/87ac5655-36e3-45db-ae02-b005ef505f1b)
 
 
 ## Choix du serveur d'hébergement
