@@ -183,7 +183,7 @@ De façon générale, nous avons implémenter peu, voire pas assez de politiques
 
 Nous avons  utilisé HostedScan pour tester les vulnérabilités de notre application. Le résumé des resultats est le suivant
 
-
+![](https://github.com/hmoulayez/Projet-Dev-III-G06-/blob/main/TestSecu.JPG?raw=true)
 
 ## Cadre légal
 
