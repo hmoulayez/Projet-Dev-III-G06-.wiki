@@ -1,5 +1,7 @@
 # Déploiement
 
+
+
 ## Choix du serveur d'hébergement
 
 Nous avons choisi d'héberger notre serveur chez AWS. Plus précisément, nous utilisons le service Lightsail d'AWS. C'est un service qui est préconfiguré pour le type d'environnement que l'on souhaite utilisé. Dans notre cas nous l'utilisons sous Linux adapté à Nodejs. Il y a un serveur Apache qui tourne derrière que nous ne gérons pas directement. Cependant, nous pouvons le faire en cas de besoin. Par exemple, pour le mapping des ports et la redirection de requetes http en https, nous avons du intervenir directement sur le serveur Apache. Ce choix se justifie surtout par le fait que notre application est d'assez petite taille et est destiné à un petite entreprise. Dans un premier temps, nous n'avons pas besoin de configuration particulièrement poussée pour les besoins de l'application. Cependant, si le besoin évolue à l'avenir, il n'y a aucun contrainte à configurer le serveur de façon adéquate. Le prix est également un des facteurs déterminant pour ce choix. En tant que nouveau clients, nous avons un an de service gratuit et ensuite nous pourrions choisir la tarification qui nous convient. De plus, Ligthsail propose une garantie de disponibilité de 99%. Cela est rendu possible grâce à la redondance de l'infrastructure. En plus de la sécurité qui est également garanti, il existe un support technique disponible 24/24. Lightsail ne prend en charge que notre Backend. 
@@ -233,4 +235,4 @@ Dans la page contact du site, il y'a déjà différents moyen de contacter l'ent
 
 ### Bilan de la sécurisation
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+D'après notre analyse, la sécurité mise en place est acceptable. Nus pensons que notre infrastructure est assez bien protégée. Toutes les communications entre elles se sont en https. Ce qui manque surtout, c'est la sécurité du code. Les bonnes pratiques pour la sécurité du code n'ont pas été souvent adoptées.
