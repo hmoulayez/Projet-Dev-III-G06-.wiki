@@ -187,11 +187,47 @@ De façon générale, nous avons implémenter peu, voire pas assez de politiques
 
 ### Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Les principales contraintes légales qui s'appliquent à notre application sont le RGPD et les obligations Légales pour les entreprises
 
-### Mise en oeuvre de ces contraintes
+#### RGPD
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+En Europe, l'une des contraintes les plus importantes est le RGPD (Règlement général sur la protection des données), qui a été adopté en 2016 et est appliqué depuis 2018. Le RGPD vise à réguler l'utilisation des données privées des utilisateurs sur les sites web et les services en ligne, et il s'applique aux sites européens ainsi qu'aux sites hors Europe ayant des clients européens.
+
+Les trois principales règles du RGPD sont les suivantes :
+
+Collecte de données : Les sites web sont autorisés à collecter uniquement les données personnelles nécessaires à leurs activités professionnelles.
+
+Consentement de l'utilisateur : Les utilisateurs doivent être informés de la collecte de leurs données personnelles et doivent donner leur accord explicite à cette collecte.
+
+Droit à l'oubli : Les sites web doivent mettre en place des mécanismes permettant aux utilisateurs de supprimer leurs données personnelles des bases de données en cas d'atteinte à leur vie privée.
+
+Ainsi, le RGPD vise à protéger la vie privée des utilisateurs en réglementant la collecte et l'utilisation de leurs données personnelles, et il impose aux entreprises de respecter ces règles pour garantir la conformité avec la législation en vigueur.
+
+#### Obligations Légales pour les entreprises
+
+Lorsqu'un site web représente une entreprise, il est nécessaire d'inclure certaines informations essentielles :
+
+Identification de l'entreprise : Le site web doit clairement indiquer le nom de l'entreprise afin d'identifier l'entité responsable du site.
+
+Adresse géographique : L'adresse physique de l'entreprise doit être précisée sur le site web. Cela permet aux utilisateurs de savoir où l'entreprise est située.
+
+Coordonnées de contact directes : Les informations de contact, telles que l'adresse e-mail, le numéro de téléphone ou le formulaire de contact, doivent être fournies pour permettre aux utilisateurs de contacter directement l'entreprise.
+
+Numéro d'entreprise et numéro de TVA : Si l'entreprise est enregistrée, il est important d'indiquer son numéro d'entreprise et son numéro de TVA. Ces informations facilitent l'identification de l'entreprise et sont souvent requises dans le cadre de transactions commerciales.
+
+En fournissant ces informations sur le site web de l'entreprise, celle-ci démontre sa transparence et sa conformité aux exigences légales. Cela aide également les utilisateurs à avoir une meilleure compréhension de l'entreprise et à établir une confiance accrue dans ses activités.
+
+### Mise en œuvre de ces contraintes
+
+#### RGPD
+
+Pour respecter le RGPD, nous avons prévu de ne collecter que les données dont l'entreprise a besoin pour valider, produire et livrer une commande. Nous nous limitions donc au strict nécessaires de données pour les besoins.
+L'utilisateur peut également supprimer ses données s'il ne trouve plus l'utilité que ses dernières restent en possession de l'entreprise.
+Une page "politique de confidentialité" et une page "politique en matière de cookies" sont prévues dans le but d'informer les utilisateurs sur ce qu'il adviendrait de leurs données saisies sur le site. 
+
+#### Obligations Légales pour les entreprises
+
+Dans la page contact du site, il y'a déjà différents moyen de contacter l'entreprise (téléphone, mail, réseaux sociaux). Nous devons encore rajouter toutes les données propres à l'existence de l'entreprise telles que son numero d'entreprise, le numero TVA, l'adresses.
 
 ### Bilan de la sécurisation
 
