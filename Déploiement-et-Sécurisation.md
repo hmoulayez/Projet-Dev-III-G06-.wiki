@@ -181,7 +181,9 @@ De façon générale, nous avons implémenter peu, voire pas assez de politiques
 
 ## Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application? Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ]
+Nous avons  utilisé HostedScan pour tester les vulnérabilités de notre application. Le résumé des resultats est le suivant
+
+
 
 ## Cadre légal
 
