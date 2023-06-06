@@ -53,7 +53,6 @@ J'ai eu quelques difficultés rencontrées en cours de route. Au début, la conc
 Malheureusement, cette négligence a engendré divers problèmes lors de l'envoi des e-mails à partir du formulaire, ce qui a été une source de frustration et de remise en question. Cependant, au lieu de me laisser abattre, j'ai consacré mes efforts à résoudre ces erreurs.
 
 En fin de compte, l'implémentation de la page de contact a été un apprentissage précieux sur l'importance d'une planification adéquate du développement, ainsi que sur la nécessité de prendre en compte tous les aspects d'un projet
-## US perso étudiant 4 [nom étud. 4]
 
 ## US perso étudiant 3 [Verkyndt Jérôme]
 
@@ -66,3 +65,6 @@ En fin de compte, l'implémentation de la page de contact a été un apprentissa
 * [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G06/Documents%20partages/G06%20-%20Robes/vid%C3%A9os/G06_Video-US03_Verkyndt-Je%CC%81ro%CC%82me_GestionDuCatalogue.mp4?csf=1&web=1&e=GW7HnF)
 
 ### 3. Bilan
+Pour la réalisation de cette de ma user story personnelle, j'ai passé beaucoup de temps sur internet et sur des sites de formation pour apprendre à utiliser les frameworks lors de l'implémentation de mon US, mais après ça la réalisation a été plutôt facile même si elle m'a quand même prisent beaucoup de temps à faire. J'ai tout de même eu quelques difficultés à résoudre, deux trois petit problème, mais j'ai finalement trouvé des solutions en m'informant sur internet et aussi avec l'aide du coach. Dans ce que j'ai réalisé, je suis content, car je pense qu'elle répond correctement aux différents critères d'acceptation. 
+
+## US perso étudiant 4 [nom étud. 4]
