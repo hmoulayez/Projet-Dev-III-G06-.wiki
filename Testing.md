@@ -16,6 +16,18 @@
 
 ## Tests d'intégration : Bilan
 
+4 tests : 
+
+- Le premier vérifie si la réponse de l'API renvoie un code de statut HTTP 200 .
+- Le deuxième vérifie si le contenu de la réponse renvoyée par l'API contient le mot "motdepasse".
+- Le troisième si la réponse renvoyée par l'API est un tableau JSON qui représente une liste de clients. 
+- Le dernier vérifie si chaque objet client dans le tableau de la réponse renvoyée par l'API a les propriétés avec les types de données attendus :
+   - L'identifiant (id) doit être de type "number".
+   - Le nom doit être de type "string".
+   - Le prénom  doit être de type "string".
+   - L'adresse doit être nulle (null).
+   - L'email doit être de type "string".
+   - Le mot de passe doit être de type "string".
 
 ![image](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/95857346/77916431-e4a2-4dbd-8378-9bfd4b767a65)
 
