@@ -29,7 +29,7 @@
    - L'email doit être de type "string".
    - Le mot de passe doit être de type "string".
 
-![image](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/95857346/77916431-e4a2-4dbd-8378-9bfd4b767a65)
+![image]()
 
 
 ## Tests end-to-end : Bilan
@@ -46,7 +46,7 @@
 
 La réalisation de ce teste unitaire avec jest était dur car il permet de fair des tests unitaires avec vue mais la version deux et dans notre projet nous utilisons la version trois. Ce qui fait que j'ai d'eu créer un autre répertoire avec vue.js 2 comme dépendance pour le tester. Donc pas pratique.
 
-[Lien vers le code de test produit par l'étudiant]
+![testUnit](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/92804246/7333d45c-2607-4634-954a-066378d9330a)
 
 [Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]
 
