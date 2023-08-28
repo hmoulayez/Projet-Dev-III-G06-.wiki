@@ -48,9 +48,9 @@ La réalisation de ce teste unitaire avec jest était dur car il permet de fair 
 
 ![testUnit](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/92804246/7333d45c-2607-4634-954a-066378d9330a)
 
-Vérifie que le formulaire est correctement rendu
-Vérifie si les modèles de robe son bien appelé et chargées
-Vérifie si les donnés du formulaire sont bien envoyés lors de la soumission du formulaire
+Le premier vérifie que le formulaire est correctement rendu. 
+Le deuxième vérifie si les modèles de robe son bien appelé et chargées. 
+Le troisième vérifie si les donnés du formulaire sont bien envoyés lors de la soumission du formulaire. 
 
 ## Etudiant 2
 
