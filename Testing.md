@@ -42,9 +42,9 @@
 
 # Tests individuels
 
-## Etudiant 1
+## Jérôme Verkyndt
 
-[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]
+La réalisation de ce teste unitaire avec jest était dur car il permet de fair des tests unitaires avec vue mais la version deux et dans notre projet nous utilisons la version trois. Ce qui fait que j'ai d'eu créer un autre répertoire avec vue.js 2 comme dépendance pour le tester. Donc pas pratique.
 
 [Lien vers le code de test produit par l'étudiant]
 
