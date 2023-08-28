@@ -29,7 +29,7 @@
    - L'email doit être de type "string".
    - Le mot de passe doit être de type "string".
 
-![image]()
+![image](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/95857346/77916431-e4a2-4dbd-8378-9bfd4b767a65)
 
 
 ## Tests end-to-end : Bilan
