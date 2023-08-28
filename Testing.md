@@ -48,7 +48,9 @@ La réalisation de ce teste unitaire avec jest était dur car il permet de fair 
 
 ![testUnit](https://github.com/hmoulayez/Projet-Dev-III-G06-/assets/92804246/7333d45c-2607-4634-954a-066378d9330a)
 
-[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]
+1. Vérifie que le formulaire est correctement rendu
+2. Vérifie si les modèles de robe son bien appelé et chargées
+3. Vérifie si les donnés du formulaire sont bien envoyés lors de la soumission du formulaire
 
 ## Etudiant 2
 
